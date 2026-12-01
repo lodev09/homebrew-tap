@@ -25,6 +25,7 @@ Upgrade with `brew upgrade --cask <cask>`. Uninstall with
 | --- | --- |
 | [`animenyu`](Casks/animenyu.rb) | [AniMenyu](https://github.com/lodev09/animenyu): menu bar app for tracking airing anime on AniList (Apple Silicon, macOS 14+) |
 | [`neotorrent`](Casks/neotorrent.rb) | [NeoTorrent](https://github.com/lodev09/neotorrent): native torrent client (Apple Silicon, macOS 15+) |
+| [`tokeimenyu`](Casks/tokeimenyu.rb) | [TokeiMenyu](https://github.com/lodev09/tokeimenyu): menu bar app for tracking Claude and Codex usage limits (macOS 14+) |
 
 ## Adding a cask
 
