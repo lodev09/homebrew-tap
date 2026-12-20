@@ -1,6 +1,6 @@
 cask "animenyu" do
-  version "1.3.1"
-  sha256 "6f86127d89d4ea0ab33a3e903a5ed5e3a0a1dd8e41a7abf1a52389c2929d8347"
+  version "1.3.2"
+  sha256 "47e62a13d3ccd2ceef5289683858f5536730bf332b1d52be4b0de947496c8f44"
 
   url "https://github.com/lodev09/animenyu/releases/download/v#{version}/AniMenyu-#{version}.dmg"
   name "AniMenyu"
